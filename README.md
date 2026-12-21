@@ -574,6 +574,7 @@ document.addEventListener("DOMContentLoaded", () => {
     new Calculator();
 });
 ## OUTPUT
+```
 <img width="1807" height="908" alt="image" src="https://github.com/user-attachments/assets/f8aa0ebd-4ec7-48c9-b8f3-255a6cfebaa7" />
 
 
